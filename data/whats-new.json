@@ -1,73 +1,73 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-07T23:28:09.644Z",
+  "generatedAt": "2026-11-21T15:04:44.099Z",
   "period": {
-    "start": "2026-11-01",
-    "end": "2026-11-08"
+    "start": "2026-11-08",
+    "end": "2026-11-22"
   },
   "items": [
     {
-      "id": "2026-11-08-omoi-altar-15",
-      "kind": "app",
-      "date": "2026-11-02",
-      "url": "https://apps.apple.com/jp/app/%E6%83%B3%E3%81%84%E3%81%AE%E7%A5%AD%E5%A3%87/id6770172873",
-      "ja": {
-        "label": "アプリ更新",
-        "title": "想いの祭壇1.5、マーカーなしで置けるように",
-        "summary": "机や床への仮配置を確認し、「ここに置く」で祭壇を固定。印刷した共通マーカーを使う方法も残し、配置後の操作は右上のメニューにまとめました。"
-      },
-      "en": {
-        "label": "APP UPDATE",
-        "title": "Omoi Altar 1.5 adds markerless placement",
-        "summary": "Preview an altar on a desk or floor, then confirm its position. Printed common markers remain available, while controls after placement are gathered in the upper-right menu."
-      }
-    },
-    {
-      "id": "2026-11-08-note-bamboo-boundary",
+      "id": "2026-11-22-note-thought",
       "kind": "note",
-      "date": "2026-11-01",
-      "url": "https://note.com/daishin_ueyama/n/nfeb0a7e45868",
+      "date": "2026-11-21",
+      "url": "https://note.com/daishin_ueyama/n/n3f28db9e9280",
       "ja": {
-        "label": "新しい随筆",
-        "title": "「自然との戦いを楽しむ」を公開",
-        "summary": "広がった竹やぶを手入れする一日から、子供時代のタケノコ掘りが果たしていた役割を読み直す随筆。面倒な作業のあとに残った達成感と、自然との境界を保ちながら暮らす楽しさを綴ります。"
+        "label": "新着note",
+        "title": "リーマン予想をきっかけに、思考と思想を考える",
+        "summary": "AIが高度な問題を解く時代を想像し、答えを出すことと、その答えをどう受け止め、何を大切にするかを分けて考えた随筆。"
       },
       "en": {
         "label": "NEW ESSAY",
-        "title": "Finding enjoyment in working with nature",
-        "summary": "A day clearing encroaching bamboo leads Ueyama to reconsider his childhood task of digging shoots. The essay explores the satisfaction of physical work and the ongoing effort of maintaining a boundary with nature."
+        "title": "Using the Riemann hypothesis to think about AI and values",
+        "summary": "An essay imagining an AI that tackles demanding problems, and distinguishing finding an answer from deciding how to understand it and what to value."
       }
     },
     {
-      "id": "2026-11-08-minjoya-friday-night",
-      "kind": "project",
-      "date": "2026-11-04",
-      "url": "https://joya-bell-night.dueyama.chatgpt.site/",
+      "id": "2026-11-22-note-amida",
+      "kind": "note",
+      "date": "2026-11-20",
+      "url": "https://note.com/daishin_ueyama/n/n85b551db593e",
       "ja": {
-        "label": "次の公開テスト",
-        "title": "みんじょや、11月13日の特別な夜へ",
-        "summary": "「13th Friday night」を11月13日に予定。日本時間23:00:24から先着100名の参加受付、23:10:24開始、13秒間隔で13打、最後の一打は23:13。現在は全国モードを休止し、手元での試し打ちを公開しています。"
+        "label": "新着note",
+        "title": "阿弥陀経CODEDを3Dで再制作",
+        "summary": "お経の文字を0と1の光に変えた作品を、ブラウザで見られる3D展示に。文字が読めなくても、そこに意味はあるのかを問い直します。"
       },
       "en": {
-        "label": "UPCOMING PUBLIC TEST",
-        "title": "Minjoya plans a special November 13 night",
-        "summary": "The “13th Friday night” shared-bell test is planned for November 13. Registration opens at 23:00:24 JST for up to 100 participants; 13 strikes begin at 23:10:24 and end at 23:13. Shared mode is currently paused, with local practice available."
+        "label": "NEW ESSAY",
+        "title": "Amida Sutra CODED re-created in 3D",
+        "summary": "A browser-based 3D exhibition revisits an installation that turned sutra characters into binary light, asking what meaning remains when the characters are unreadable."
       }
     },
     {
-      "id": "2026-11-08-r6s-pi5-log-move",
-      "kind": "site",
-      "date": "2026-11-07",
-      "url": "https://r6s-openwrt-lab-notes.dueyama.chatgpt.site/",
+      "id": "2026-11-22-note-three-body",
+      "kind": "note",
+      "date": "2026-11-17",
+      "url": "https://note.com/daishin_ueyama/n/nbf4036426b59",
       "ja": {
-        "label": "技術記録",
-        "title": "ルーターのログ保存・集計をPi 5へ",
-        "summary": "R6Sの公開技術記録に、Snort・WANログの保存とSQL集計をRaspberry Pi 5へ移した経過を追加。R6Sは通信制御・検知・NPU処理を担当し、移設後の照会や復元コピーの照合、残る未確認事項も記録しています。"
+        "label": "新着note",
+        "title": "三体問題をブラウザで眺める",
+        "summary": "小説『三体』をきっかけに、三つの天体が互いの重力でどう動くかを、ブラウザで試せるシミュレーションにしました。"
       },
       "en": {
-        "label": "TECHNICAL NOTES",
-        "title": "Moving router log storage and analysis to Pi 5",
-        "summary": "The public R6S notes document moving Snort/WAN log storage and SQL processing to Raspberry Pi 5. R6S retains routing, detection, and NPU work. The record distinguishes verified queries and restored-copy checks from remaining unverified conditions."
+        "label": "NEW ESSAY",
+        "title": "Watching the three-body problem in a browser",
+        "summary": "Inspired by the novel The Three-Body Problem, a browser simulation lets readers explore how three bodies move under their mutual gravity."
+      }
+    },
+    {
+      "id": "2026-11-22-note-templedb",
+      "kind": "note",
+      "date": "2026-11-15",
+      "url": "https://note.com/daishin_ueyama/n/n0ae505ace652",
+      "ja": {
+        "label": "新着note",
+        "title": "先代の記録を受け継ぐTempleDB",
+        "summary": "先代からの寺院記録を引き継ぎ、実際の寺務に合わせてAIとデータベースを育てた8か月を振り返ります。"
+      },
+      "en": {
+        "label": "NEW ESSAY",
+        "title": "Eight months of building TempleDB",
+        "summary": "A look back at eight months of building a database with AI to carry forward inherited temple records and support everyday work."
       }
     }
   ]
