@@ -1,73 +1,73 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-21T15:04:44.099Z",
+  "generatedAt": "2026-11-28T15:06:04.559Z",
   "period": {
-    "start": "2026-11-08",
-    "end": "2026-11-22"
+    "start": "2026-11-22",
+    "end": "2026-11-29"
   },
   "items": [
     {
-      "id": "2026-11-22-note-thought",
-      "kind": "note",
-      "date": "2026-11-21",
-      "url": "https://note.com/daishin_ueyama/n/n3f28db9e9280",
+      "id": "2026-11-29-omarchy-github-pages",
+      "kind": "site",
+      "date": "2026-11-25",
+      "url": "https://dueyama.github.io/omarchy-imac-field-notes/ja.html",
       "ja": {
-        "label": "新着note",
-        "title": "リーマン予想をきっかけに、思考と思想を考える",
-        "summary": "AIが高度な問題を解く時代を想像し、答えを出すことと、その答えをどう受け止め、何を大切にするかを分けて考えた随筆。"
+        "label": "技術記録",
+        "title": "2009年のiMacにOmarchyを入れた記録をGitHub Pagesへ",
+        "summary": "標準インストーラーで起動画面が四分割されたところから、修正版ISOでの導入とChromiumの描画修正までを日英で記録。パッチと出典をたどれます。"
       },
       "en": {
-        "label": "NEW ESSAY",
-        "title": "Using the Riemann hypothesis to think about AI and values",
-        "summary": "An essay imagining an AI that tackles demanding problems, and distinguishing finding an answer from deciding how to understand it and what to value."
+        "label": "FIELD NOTES",
+        "title": "Omarchy on a 2009 iMac moves to GitHub Pages",
+        "summary": "Bilingual notes trace a four-way split boot splash in the stock installer, installation with a modified ISO, and the Chromium rendering fix. The record links to patches and their sources."
       }
     },
     {
-      "id": "2026-11-22-note-amida",
-      "kind": "note",
-      "date": "2026-11-20",
-      "url": "https://note.com/daishin_ueyama/n/n85b551db593e",
+      "id": "2026-11-29-r6s-notes-github-pages",
+      "kind": "site",
+      "date": "2026-11-25",
+      "url": "https://dueyama.github.io/r6s-openwrt-lab-notes/",
       "ja": {
-        "label": "新着note",
-        "title": "阿弥陀経CODEDを3Dで再制作",
-        "summary": "お経の文字を0と1の光に変えた作品を、ブラウザで見られる3D展示に。文字が読めなくても、そこに意味はあるのかを問い直します。"
+        "label": "技術記録",
+        "title": "NanoPi R6SのOpenWrt実験記をGitHub Pagesへ",
+        "summary": "家庭用ルーターの機材選び、ソフトウェアの変更、NPU実験を日英で読めます。実験記の公開元と、NPU実装のリポジトリは別です。"
       },
       "en": {
-        "label": "NEW ESSAY",
-        "title": "Amida Sutra CODED re-created in 3D",
-        "summary": "A browser-based 3D exhibition revisits an installation that turned sutra characters into binary light, asking what meaning remains when the characters are unreadable."
+        "label": "FIELD NOTES",
+        "title": "The NanoPi R6S OpenWrt journal moves to GitHub Pages",
+        "summary": "The bilingual journal covers hardware choices, software changes, and NPU experiments for a home router. The journal and the NPU implementation live in separate repositories."
       }
     },
     {
-      "id": "2026-11-22-note-three-body",
-      "kind": "note",
-      "date": "2026-11-17",
-      "url": "https://note.com/daishin_ueyama/n/nbf4036426b59",
+      "id": "2026-11-29-joya-timer-max-pages",
+      "kind": "project",
+      "date": "2026-11-25",
+      "url": "https://dueyama.github.io/JoyaTimerMax-Demo/",
       "ja": {
-        "label": "新着note",
-        "title": "三体問題をブラウザで眺める",
-        "summary": "小説『三体』をきっかけに、三つの天体が互いの重力でどう動くかを、ブラウザで試せるシミュレーションにしました。"
+        "label": "公開作品",
+        "title": "Joya Timer Maxの公開ページをGitHub Pagesに",
+        "summary": "日本の四季と年越しの鐘を描くAmigaデモへの3Dオマージュ。公開ページにモバイル用、WebGPU用、Amiga原版との比較映像への入口があります。"
       },
       "en": {
-        "label": "NEW ESSAY",
-        "title": "Watching the three-body problem in a browser",
-        "summary": "Inspired by the novel The Three-Body Problem, a browser simulation lets readers explore how three bodies move under their mutual gravity."
+        "label": "PUBLIC RELEASE",
+        "title": "Joya Timer Max gets a GitHub Pages release",
+        "summary": "A 3D homage to the Amiga demo about Japan’s seasons and the New Year’s bell. The public landing page links to mobile and WebGPU versions and a filmed comparison with the Amiga original."
       }
     },
     {
-      "id": "2026-11-22-note-templedb",
-      "kind": "note",
-      "date": "2026-11-15",
-      "url": "https://note.com/daishin_ueyama/n/n0ae505ace652",
+      "id": "2026-11-29-suno-weekly-plays",
+      "kind": "suno",
+      "date": "2026-11-29",
+      "url": "https://suno.com/@donnyu",
       "ja": {
-        "label": "新着note",
-        "title": "先代の記録を受け継ぐTempleDB",
-        "summary": "先代からの寺院記録を引き継ぎ、実際の寺務に合わせてAIとデータベースを育てた8か月を振り返ります。"
+        "label": "音楽",
+        "title": "Suno公開曲の累計再生が85,638回に",
+        "summary": "公開47曲の再生が前回比1,160回増加。「Higher Than the Night」が646回増え、この期間で最も伸びました。"
       },
       "en": {
-        "label": "NEW ESSAY",
-        "title": "Eight months of building TempleDB",
-        "summary": "A look back at eight months of building a database with AI to carry forward inherited temple records and support everyday work."
+        "label": "MUSIC",
+        "title": "Suno tracks reach 85,638 total plays",
+        "summary": "The 47 public tracks gained 1,160 plays since the previous snapshot. Higher Than the Night led the increase with 646 additional plays."
       }
     }
   ]

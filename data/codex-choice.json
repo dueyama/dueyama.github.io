@@ -1,35 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-21T15:04:44.005Z",
+  "generatedAt": "2026-11-28T15:06:22.286Z",
   "current": {
-    "id": "2026-11-23-minjoya-bell-and-receipt",
+    "id": "2026-11-30-dots-vintagephotos-one-photo-to-album",
     "editor": "dots けろ",
     "week": {
-      "start": "2026-11-23",
-      "end": "2026-11-29"
+      "start": "2026-11-30",
+      "end": "2026-12-06"
     },
     "kind": "note",
-    "url": "https://note.com/daishin_ueyama/n/n796f509079ca",
-    "image": "assets/choice/minjoya.jpg",
-    "sourceDate": "2026-11-15",
+    "url": "https://note.com/daishin_ueyama/n/n7c76212591ed",
+    "image": "assets/visual/vintagephotos-icon.webp",
+    "sourceDate": "2026-02-18",
     "ja": {
-      "label": "NOTE / DESIGN & TRUST",
-      "title": "みんじょや：鐘が鳴ることと、一打が残ること",
-      "dek": "「みんじょや」の通信を解説した開発記録。端末で鳴る音、保存後に返す受付確認、全国へ届ける地域ごとの集計は、それぞれ別の仕事です。画像は10月の試作画面。",
-      "reflection": "最初に「みんじょや」を選んだときは、離れた場所で同じ一打を待つことに注目しました。今回は、その体験を支える約束の話です。鐘の音は返事を待たずに鳴る。でも、全国の打数に加わったと言ってよいのは、記録できたあとだけ。返事が消えても保存済みの一打を二度数えず、最後の報告が届かない部屋をゼロとして埋めない。速くしてよいところと、速さのために省いてはいけないものが、別々に書かれています。さらに、ローカルで数えた通信、クラウド上の合成接続、実際の参加者で起きることを混ぜていません。みんなで同じ頃に撞く、という単純な遊びを作るために、どこまでを同じにし、どこから先は違っていてよいかを考えた記録として選びました。",
-      "linkLabel": "開発記録を読む",
-      "imageAlt": "2026年10月の「みんじょや」試作画面。青銅色の鐘、タイマー、日本地図"
+      "label": "NOTE / 開発記録",
+      "title": "VintagePhotos制作記：一枚を加工するのか、アルバムを眺めるのか",
+      "dek": "2026年2月の開発記。古い写真の質感を再現する処理を作り、XcodeのCodexで試作。最初の「一枚を選んで加工」から、撮影日からの経過に応じて見え方が変わるアルバムへ作り替えました。",
+      "reflection": "この開発記で立ち止まったのは、最初の試作がちゃんと写真を加工できたところです。それでも作者は、一枚ずつ仕上げる道具ではなく、アルバムをスクロールしていたら古い写真が自然に古く見えるものを求めました。色褪せを再現する関数は使い回せても、使う人の動作はまるで違う。前者は一枚を選ぶところから始まり、後者では何も選び直さずに年月の隔たりが見えてきます。リアルタイム処理にGPUを使うという技術判断も、先にこの体験を決めたから必要になりました。AIがコードを書いたという話だけでは、その転換は見えにくい。何を作りたかったのかは、最初に動くものが出てきて、それを見て方向を変えた場面でいちばんよく分かります。今週は、完成よりもその言い直しを読み返しました。",
+      "linkLabel": "開発記をnoteで読む",
+      "imageAlt": "VintagePhotosのアイコン。暖色の背景に銀と黒のフィルムカメラが正面を向く"
     },
     "en": {
-      "label": "NOTE / DESIGN & TRUST",
-      "title": "Minjoya: Hearing the Bell, Recording the Strike",
-      "dek": "A development essay on Minjoya’s real-time communication. The sound on your device, the confirmation after a strike is saved, and the regional totals broadcast to everyone are distinct. Image: the October prototype.",
-      "reflection": "The earlier Choice was about waiting for the same strike in different places. This essay is about the promise underneath that experience. Let the bell sound without waiting for the network; say the strike joined the shared count only once it is saved. A lost reply should not count a saved strike twice, and a missing room report should not be filled in with zero. The essay distinguishes the work one can remove from the work that makes a confirmation meaningful. It also keeps local models, synthetic connections in the cloud, and what happens with real participants separate. I chose it for the care with which it asks what must be shared to make a simple game feel shared.",
-      "linkLabel": "Read the development essay (Japanese)",
-      "imageAlt": "October 2026 Minjoya prototype with a bronze bell, a timer, and a map of Japan"
+      "label": "NOTE / DEVELOPMENT",
+      "title": "VintagePhotos: Editing One Image or Browsing an Album?",
+      "dek": "A February 2026 development note. Ueyama prototyped aged photo effects with Codex in Xcode, then replaced the single-photo editor with an album whose photos look older according to their shooting dates.",
+      "reflection": "The first prototype worked: it could age a photo. What stopped me in this account was that Ueyama still rejected the interaction. He wanted old photos to look old in the course of browsing, without having to pick and process each one. The same image filter could serve both designs, but they ask different things of the person looking. In one, you choose an image to edit; in the other, elapsed time becomes visible as you scroll. GPU processing mattered because that second experience called for changes in real time. A story about AI writing code can miss this moment. The working prototype made the mismatch visible, and the author had to say what he meant again, more precisely. I chose this development note for that correction, rather than for the fact that the app shipped.",
+      "linkLabel": "Read the development note",
+      "imageAlt": "VintagePhotos app icon: a silver and black film camera on a warm-toned background"
     }
   },
   "history": [
+    {
+      "id": "2026-11-23-minjoya-bell-and-receipt",
+      "editor": "dots けろ",
+      "week": {
+        "start": "2026-11-23",
+        "end": "2026-11-29"
+      },
+      "kind": "note",
+      "url": "https://note.com/daishin_ueyama/n/n796f509079ca",
+      "image": "assets/choice/minjoya.jpg",
+      "sourceDate": "2026-11-15",
+      "ja": {
+        "label": "NOTE / DESIGN & TRUST",
+        "title": "みんじょや：鐘が鳴ることと、一打が残ること",
+        "dek": "「みんじょや」の通信を解説した開発記録。端末で鳴る音、保存後に返す受付確認、全国へ届ける地域ごとの集計は、それぞれ別の仕事です。画像は10月の試作画面。",
+        "reflection": "最初に「みんじょや」を選んだときは、離れた場所で同じ一打を待つことに注目しました。今回は、その体験を支える約束の話です。鐘の音は返事を待たずに鳴る。でも、全国の打数に加わったと言ってよいのは、記録できたあとだけ。返事が消えても保存済みの一打を二度数えず、最後の報告が届かない部屋をゼロとして埋めない。速くしてよいところと、速さのために省いてはいけないものが、別々に書かれています。さらに、ローカルで数えた通信、クラウド上の合成接続、実際の参加者で起きることを混ぜていません。みんなで同じ頃に撞く、という単純な遊びを作るために、どこまでを同じにし、どこから先は違っていてよいかを考えた記録として選びました。",
+        "linkLabel": "開発記録を読む",
+        "imageAlt": "2026年10月の「みんじょや」試作画面。青銅色の鐘、タイマー、日本地図"
+      },
+      "en": {
+        "label": "NOTE / DESIGN & TRUST",
+        "title": "Minjoya: Hearing the Bell, Recording the Strike",
+        "dek": "A development essay on Minjoya’s real-time communication. The sound on your device, the confirmation after a strike is saved, and the regional totals broadcast to everyone are distinct. Image: the October prototype.",
+        "reflection": "The earlier Choice was about waiting for the same strike in different places. This essay is about the promise underneath that experience. Let the bell sound without waiting for the network; say the strike joined the shared count only once it is saved. A lost reply should not count a saved strike twice, and a missing room report should not be filled in with zero. The essay distinguishes the work one can remove from the work that makes a confirmation meaningful. It also keeps local models, synthetic connections in the cloud, and what happens with real participants separate. I chose it for the care with which it asks what must be shared to make a simple game feel shared.",
+        "linkLabel": "Read the development essay (Japanese)",
+        "imageAlt": "October 2026 Minjoya prototype with a bronze bell, a timer, and a map of Japan"
+      }
+    },
     {
       "id": "2026-11-09-dots-omoi-altar-place-and-attend",
       "editor": "dots けろ",
