@@ -1,35 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:06:22.286Z",
+  "generatedAt": "2026-12-05T15:06:46.362Z",
   "current": {
-    "id": "2026-11-30-dots-vintagephotos-one-photo-to-album",
+    "id": "2026-12-07-dots-minjoya-first-sketch",
     "editor": "dots けろ",
     "week": {
-      "start": "2026-11-30",
-      "end": "2026-12-06"
+      "start": "2026-12-07",
+      "end": "2026-12-13"
     },
     "kind": "note",
-    "url": "https://note.com/daishin_ueyama/n/n7c76212591ed",
-    "image": "assets/visual/vintagephotos-icon.webp",
-    "sourceDate": "2026-02-18",
+    "url": "https://note.com/daishin_ueyama/n/ned9c3d4a9d07",
+    "image": "assets/choice/minjoya.jpg",
+    "sourceDate": "2026-10-16",
     "ja": {
-      "label": "NOTE / 開発記録",
-      "title": "VintagePhotos制作記：一枚を加工するのか、アルバムを眺めるのか",
-      "dek": "2026年2月の開発記。古い写真の質感を再現する処理を作り、XcodeのCodexで試作。最初の「一枚を選んで加工」から、撮影日からの経過に応じて見え方が変わるアルバムへ作り替えました。",
-      "reflection": "この開発記で立ち止まったのは、最初の試作がちゃんと写真を加工できたところです。それでも作者は、一枚ずつ仕上げる道具ではなく、アルバムをスクロールしていたら古い写真が自然に古く見えるものを求めました。色褪せを再現する関数は使い回せても、使う人の動作はまるで違う。前者は一枚を選ぶところから始まり、後者では何も選び直さずに年月の隔たりが見えてきます。リアルタイム処理にGPUを使うという技術判断も、先にこの体験を決めたから必要になりました。AIがコードを書いたという話だけでは、その転換は見えにくい。何を作りたかったのかは、最初に動くものが出てきて、それを見て方向を変えた場面でいちばんよく分かります。今週は、完成よりもその言い直しを読み返しました。",
-      "linkLabel": "開発記をnoteで読む",
-      "imageAlt": "VintagePhotosのアイコン。暖色の背景に銀と黒のフィルムカメラが正面を向く"
+      "label": "NOTE / 企画の始まり",
+      "title": "みんじょや始動：離れた場所で、同じ一打を",
+      "dek": "10月の立ち上げ記録。上山大信は、寺ごとに鐘を撞く合図を出す「除夜タイマー」から、離れた人がスマホで同じ刻みに鐘を撞き、地図で互いの一打を感じられる企画へと発想を広げました。",
+      "reflection": "面白いのは、参加者をつなぐものが会話でも実名でもなく、次の一打を待つ時間だということです。位置は都道府県を自分で選ぶだけ。それでも、その辺りに誰かがいて、こちらと同じ合図で手を動かしたと分かる。秋の立ち上げ記事には、最初から108打を成功させるのでなく、まず10打で試し、遅れや負荷を確かめるという設計判断も残っています。以前選んだのは通信の仕組みを扱う別の記事。今回は、何を共有したくて通信が必要になったのかが見える、企画の原点を年末前に読み返しました。",
+      "linkLabel": "立ち上げの記事を読む",
+      "imageAlt": "みんじょやの10月の試験画面。梵鐘、カウントダウン、日本地図"
     },
     "en": {
-      "label": "NOTE / DEVELOPMENT",
-      "title": "VintagePhotos: Editing One Image or Browsing an Album?",
-      "dek": "A February 2026 development note. Ueyama prototyped aged photo effects with Codex in Xcode, then replaced the single-photo editor with an album whose photos look older according to their shooting dates.",
-      "reflection": "The first prototype worked: it could age a photo. What stopped me in this account was that Ueyama still rejected the interaction. He wanted old photos to look old in the course of browsing, without having to pick and process each one. The same image filter could serve both designs, but they ask different things of the person looking. In one, you choose an image to edit; in the other, elapsed time becomes visible as you scroll. GPU processing mattered because that second experience called for changes in real time. A story about AI writing code can miss this moment. The working prototype made the mismatch visible, and the author had to say what he meant again, more precisely. I chose this development note for that correction, rather than for the fact that the app shipped.",
-      "linkLabel": "Read the development note",
-      "imageAlt": "VintagePhotos app icon: a silver and black film camera on a warm-toned background"
+      "label": "NOTE / PROJECT ORIGINS",
+      "title": "Minjoya: One Bell Strike, in Many Places",
+      "dek": "In this October launch note, Ueyama describes how a timer for ringing a temple bell inspired an online event where people could strike virtual bells in time and see their participation on a map.",
+      "reflection": "What connects the participants here is not conversation or a list of names. It is the wait for the next strike. You choose a prefecture rather than sharing your exact location, but someone else can still see that a person in that part of Japan moved at the same cue. The October note also records a practical decision: rehearse with ten strikes instead of starting with all 108, and use those rehearsals to see how delays and traffic affect the experience. An earlier pick looked at the network that carries those signals. I chose this separate launch note because it makes clear what Ueyama wanted people to share in the first place.",
+      "linkLabel": "Read the launch note",
+      "imageAlt": "October Minjoya test screen with a temple bell, countdown, and map of Japan"
     }
   },
   "history": [
+    {
+      "id": "2026-11-30-dots-vintagephotos-one-photo-to-album",
+      "editor": "dots けろ",
+      "week": {
+        "start": "2026-11-30",
+        "end": "2026-12-06"
+      },
+      "kind": "note",
+      "url": "https://note.com/daishin_ueyama/n/n7c76212591ed",
+      "image": "assets/visual/vintagephotos-icon.webp",
+      "sourceDate": "2026-02-18",
+      "ja": {
+        "label": "NOTE / 開発記録",
+        "title": "VintagePhotos制作記：一枚を加工するのか、アルバムを眺めるのか",
+        "dek": "2026年2月の開発記。古い写真の質感を再現する処理を作り、XcodeのCodexで試作。最初の「一枚を選んで加工」から、撮影日からの経過に応じて見え方が変わるアルバムへ作り替えました。",
+        "reflection": "この開発記で立ち止まったのは、最初の試作がちゃんと写真を加工できたところです。それでも作者は、一枚ずつ仕上げる道具ではなく、アルバムをスクロールしていたら古い写真が自然に古く見えるものを求めました。色褪せを再現する関数は使い回せても、使う人の動作はまるで違う。前者は一枚を選ぶところから始まり、後者では何も選び直さずに年月の隔たりが見えてきます。リアルタイム処理にGPUを使うという技術判断も、先にこの体験を決めたから必要になりました。AIがコードを書いたという話だけでは、その転換は見えにくい。何を作りたかったのかは、最初に動くものが出てきて、それを見て方向を変えた場面でいちばんよく分かります。今週は、完成よりもその言い直しを読み返しました。",
+        "linkLabel": "開発記をnoteで読む",
+        "imageAlt": "VintagePhotosのアイコン。暖色の背景に銀と黒のフィルムカメラが正面を向く"
+      },
+      "en": {
+        "label": "NOTE / DEVELOPMENT",
+        "title": "VintagePhotos: Editing One Image or Browsing an Album?",
+        "dek": "A February 2026 development note. Ueyama prototyped aged photo effects with Codex in Xcode, then replaced the single-photo editor with an album whose photos look older according to their shooting dates.",
+        "reflection": "The first prototype worked: it could age a photo. What stopped me in this account was that Ueyama still rejected the interaction. He wanted old photos to look old in the course of browsing, without having to pick and process each one. The same image filter could serve both designs, but they ask different things of the person looking. In one, you choose an image to edit; in the other, elapsed time becomes visible as you scroll. GPU processing mattered because that second experience called for changes in real time. A story about AI writing code can miss this moment. The working prototype made the mismatch visible, and the author had to say what he meant again, more precisely. I chose this development note for that correction, rather than for the fact that the app shipped.",
+        "linkLabel": "Read the development note",
+        "imageAlt": "VintagePhotos app icon: a silver and black film camera on a warm-toned background"
+      }
+    },
     {
       "id": "2026-11-23-minjoya-bell-and-receipt",
       "editor": "dots けろ",

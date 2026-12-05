@@ -1,73 +1,73 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T15:06:04.559Z",
+  "generatedAt": "2026-12-05T15:06:46.425Z",
   "period": {
-    "start": "2026-11-22",
-    "end": "2026-11-29"
+    "start": "2026-11-29",
+    "end": "2026-12-06"
   },
   "items": [
     {
-      "id": "2026-11-29-omarchy-github-pages",
-      "kind": "site",
-      "date": "2026-11-25",
-      "url": "https://dueyama.github.io/omarchy-imac-field-notes/ja.html",
+      "id": "2026-12-06-omarchy-imac-note",
+      "kind": "note",
+      "date": "2026-12-04",
+      "url": "https://note.com/daishin_ueyama/n/n8a18fd230e4f",
       "ja": {
-        "label": "技術記録",
-        "title": "2009年のiMacにOmarchyを入れた記録をGitHub Pagesへ",
-        "summary": "標準インストーラーで起動画面が四分割されたところから、修正版ISOでの導入とChromiumの描画修正までを日英で記録。パッチと出典をたどれます。"
+        "label": "開発記",
+        "title": "母に買った2009年のiMacをOmarchyで復活",
+        "summary": "標準インストーラーで画面が四分割されたところから、Radeonの修正とLadybirdの実機試験へ。記事ではYouTubeの1080p全画面を約10分、約30 fpsで再生できた一例と、残った課題を報告しています。"
       },
       "en": {
         "label": "FIELD NOTES",
-        "title": "Omarchy on a 2009 iMac moves to GitHub Pages",
-        "summary": "Bilingual notes trace a four-way split boot splash in the stock installer, installation with a modified ISO, and the Chromium rendering fix. The record links to patches and their sources."
+        "title": "Reviving a 2009 iMac with Omarchy",
+        "summary": "The stock installer showed four copies of the boot screen. The article follows the Radeon fix and Ladybird testing, including one roughly ten-minute run of fullscreen 1080p YouTube at about 30 fps."
       }
     },
     {
-      "id": "2026-11-29-r6s-notes-github-pages",
-      "kind": "site",
-      "date": "2026-11-25",
-      "url": "https://dueyama.github.io/r6s-openwrt-lab-notes/",
+      "id": "2026-12-06-rsa-note",
+      "kind": "note",
+      "date": "2026-12-04",
+      "url": "https://note.com/daishin_ueyama/n/nfbce689b8a1d",
       "ja": {
-        "label": "技術記録",
-        "title": "NanoPi R6SのOpenWrt実験記をGitHub Pagesへ",
-        "summary": "家庭用ルーターの機材選び、ソフトウェアの変更、NPU実験を日英で読めます。実験記の公開元と、NPU実装のリポジトリは別です。"
+        "label": "数学",
+        "title": "素因数分解が速いと、なぜRSAの手紙が読めるのか",
+        "summary": "友だちに待ち合わせの時刻を伝える例から、公開鍵と秘密鍵の役割、素因数分解の速さがRSAに関わる理由を順にたどります。"
       },
       "en": {
-        "label": "FIELD NOTES",
-        "title": "The NanoPi R6S OpenWrt journal moves to GitHub Pages",
-        "summary": "The bilingual journal covers hardware choices, software changes, and NPU experiments for a home router. The journal and the NPU implementation live in separate repositories."
+        "label": "MATHEMATICS",
+        "title": "Why Fast Factoring Would Undermine RSA",
+        "summary": "A message arranging a meeting introduces public and private keys and explains why the difficulty of factoring matters to RSA."
       }
     },
     {
-      "id": "2026-11-29-joya-timer-max-pages",
-      "kind": "project",
-      "date": "2026-11-25",
-      "url": "https://dueyama.github.io/JoyaTimerMax-Demo/",
-      "ja": {
-        "label": "公開作品",
-        "title": "Joya Timer Maxの公開ページをGitHub Pagesに",
-        "summary": "日本の四季と年越しの鐘を描くAmigaデモへの3Dオマージュ。公開ページにモバイル用、WebGPU用、Amiga原版との比較映像への入口があります。"
-      },
-      "en": {
-        "label": "PUBLIC RELEASE",
-        "title": "Joya Timer Max gets a GitHub Pages release",
-        "summary": "A 3D homage to the Amiga demo about Japan’s seasons and the New Year’s bell. The public landing page links to mobile and WebGPU versions and a filmed comparison with the Amiga original."
-      }
-    },
-    {
-      "id": "2026-11-29-suno-weekly-plays",
+      "id": "2026-12-06-run-remaster",
       "kind": "suno",
-      "date": "2026-11-29",
-      "url": "https://suno.com/@donnyu",
+      "date": "2026-12-02",
+      "url": "https://suno.com/song/942607d5-aae5-4653-9433-e1e4b9cd951f",
       "ja": {
         "label": "音楽",
-        "title": "Suno公開曲の累計再生が85,638回に",
-        "summary": "公開47曲の再生が前回比1,160回増加。「Higher Than the Night」が646回増え、この期間で最も伸びました。"
+        "title": "「run (Remastered)」をSunoで公開",
+        "summary": "Sunoの公開一覧に「run」のリマスター版が加わり、公開曲は48曲になりました。"
       },
       "en": {
         "label": "MUSIC",
-        "title": "Suno tracks reach 85,638 total plays",
-        "summary": "The 47 public tracks gained 1,160 plays since the previous snapshot. Higher Than the Night led the increase with 646 additional plays."
+        "title": "“run (Remastered)” joins the Suno catalog",
+        "summary": "The remastered version of “run” brings the public Suno catalog to 48 tracks."
+      }
+    },
+    {
+      "id": "2026-12-06-yokan-note",
+      "kind": "note",
+      "date": "2026-12-02",
+      "url": "https://note.com/daishin_ueyama/n/n9e95051913ee",
+      "ja": {
+        "label": "日常の科学",
+        "title": "とらやの羊羹、金属と同じ大きさなら？",
+        "summary": "羊羹の測定例を手がかりに、人体や金、超軽量合金と同じ体積で比較。手に持った「ずっしり」を密度に置き換えた読み物です。"
+      },
+      "en": {
+        "label": "EVERYDAY SCIENCE",
+        "title": "How Heavy Is Yōkan, Really?",
+        "summary": "Starting from measured examples of yōkan, the essay compares equal volumes of the confection, the human body, gold, and an ultralight alloy."
       }
     }
   ]
